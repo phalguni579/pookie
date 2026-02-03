@@ -1,0 +1,94 @@
+l<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Pookie 💖</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #ffe6ee;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Comic Sans MS', cursive;
+    }
+
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4d6d;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    #yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    #no {
+      background: #ddd;
+      position: absolute;
+    }
+
+    .hug {
+      display: none;
+    }
+
+    .hug img {
+      width: 250px;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box" id="questionBox">
+    <h1>Will you be my Valentine, pookie? 💕</h1>
+    <button id="yes">Yes 🥺</button>
+    <button id="no">No 😈</button>
+  </div>
+
+  <div class="box hug" id="hugBox">
+    <h1>Yayyyy!! I knew it 🫂💖</h1>
+    <img src="https://media.giphy.com/media/l2QDM9Jnim1YVILXa/giphy.gif" alt="hug">
+    <p>Come here, my cutie 🥺</p>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("no");
+    const yesBtn = document.getElementById("yes");
+    const questionBox = document.getElementById("questionBox");
+    const hugBox = document.getElementById("hugBox");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    });
+
+    yesBtn.addEventListener("click", () => {
+      questionBox.style.display = "none";
+      hugBox.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
